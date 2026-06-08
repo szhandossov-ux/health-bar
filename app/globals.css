@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply border-gray-200 dark:border-gray-800;
+}
+
+body {
+  @apply bg-white text-gray-900 dark:bg-slate-950 dark:text-gray-100;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell',
+    'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+a {
+  @apply transition-colors;
+}
+
+/* Health Bar specific styles */
+.health-bar {
+  @apply rounded-full bg-gray-200 overflow-hidden;
+}
+
+.health-bar-fill {
+  @apply h-full transition-all duration-500;
+}
+
+.status-optimal {
+  @apply bg-optimal;
+}
+
+.status-attention {
+  @apply bg-attention;
+}
+
+.status-risk {
+  @apply bg-risk;
+}
+
+.status-unknown {
+  @apply bg-unknown;
+}
+
+/* Cards */
+.card {
+  @apply bg-white dark:bg-slate-900 rounded-xl border border-gray-200 dark:border-gray-800 p-6 transition-all;
+}
+
+.card-hover {
+  @apply card hover:shadow-lg hover:border-gray-300 dark:hover:border-gray-700;
+}
+
+/* Buttons */
+.btn {
+  @apply px-4 py-2 rounded-lg font-medium transition-colors;
+}
+
+.btn-primary {
+  @apply btn bg-primary text-white hover:bg-primary/90;
+}
+
+.btn-secondary {
+  @apply btn bg-gray-100 dark:bg-slate-800 text-gray-900 dark:text-gray-100 hover:bg-gray-200 dark:hover:bg-slate-700;
+}
+
+.btn-outline {
+  @apply btn border border-gray-300 dark:border-gray-600 text-gray-900 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-slate-800;
+}
+
+/* Badges */
+.badge {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+}
+
+.badge-optimal {
+  @apply badge bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200;
+}
+
+.badge-attention {
+  @apply badge bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-200;
+}
+
+.badge-risk {
+  @apply badge bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-200;
+}
+
+.badge-unknown {
+  @apply badge bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-200;
+}
+
+/* Tables */
+.table-container {
+  @apply overflow-x-auto;
+}
+
+.table {
+  @apply w-full text-sm;
+}
+
+.table-header {
+  @apply bg-gray-50 dark:bg-slate-800 text-gray-700 dark:text-gray-300 font-semibold;
+}
+
+.table-row {
+  @apply border-t border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-slate-800;
+}
+
+.table-cell {
+  @apply px-4 py-3;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* Gradient backgrounds */
+.gradient-primary {
+  @apply bg-gradient-to-r from-blue-500 to-cyan-400;
+}
+
+.gradient-health {
+  @apply bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950 dark:to-emerald-950;
+}
+
+/* Text utilities */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Form styles */
+input,
+textarea,
+select {
+  @apply bg-white dark:bg-slate-800 border border-gray-300 dark:border-gray-600 rounded-lg px-3 py-2 transition-colors;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  @apply outline-none ring-2 ring-primary ring-opacity-50 border-primary;
+}
+
+.input-error {
+  @apply border-red-500 ring-red-500;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-slate-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 dark:bg-gray-600 rounded-full hover:bg-gray-500 dark:hover:bg-gray-500;
+}
